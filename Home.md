@@ -3,7 +3,7 @@
 ***
 ## Spring 2025 Workshop: Fundamental Skills for Open Science
 
-This workshop provides graduate students in public universities with the necessary skills and tools required in today's AI-focused science.
+This workshop provides graduate students in public universities with developing skills and learning tools required in today's AI/ML-focused science.
 
 Ranging from covering the basic moving parts to understanding AI's role in Open Science, this workshop aims to lend an understanding where to obtain compute, covering software environments and reproducibility, the role of workflows, and aiming to create an end-to-end Machine Learning (ML) workflow.
 
