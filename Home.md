@@ -27,16 +27,16 @@ Time: Tuesdays @2PM (for Zoom link/in person information, please sign up at the 
 
 All sessions are recorded and uploaded to the [University of Arizona's DataLab YouTube channel](https://www.youtube.com/watch?v=yrrVcYYcyJQ&list=PLohiBOvMMwCv5MJHC4kcb5QyYU_iZrbG3), where you can also find the other DataLab series: [Natural Language Processing (NLP)](https://www.youtube.com/watch?v=u8jtce4JE40&list=PLohiBOvMMwCt0ZobLYsFx3V2oSh08f_W-&pp=iAQB), [Generative AI](https://www.youtube.com/watch?v=IJn9r6pJykw&list=PLohiBOvMMwCtJ7HffroNxWuVK9fg4iquN&pp=iAQB), [NextGen Geospatial](https://www.youtube.com/watch?v=iUSHoGPbKqo&list=PLohiBOvMMwCt1UL1xFPOsvTzsdoRnTzIB&pp=iAQB).
 
-| Date | Title | Topic | Description | Instructors | Material Link/Recording |
+| Date | Title/Topic | Description | Instructors | Material Link/Recording |
 | :--: | :-- | :-- | :-- | :-- | :--|
-|(01/28) | The moving parts of Functional Open Science | | Reproducibility, git, hugging face, containers, workflows | Michele Cosi / Carlos Lizárraga | Material, Recording |
-|(02/04) | AI's Role and Tools in Open Science  | | | Michele Cosi / Carlos Lizárraga | Material, Recording |
-| (02/11) | Working in the Cloud: JetStream2 | | | Michele Cosi | Material, Recording |
-| (02/18) | Handling Images & Videos pt. 1 | | | Michele Cosi | Material, Recording |
-| (02/25) | Handling Images & Videos pt. 2 | | | Michele Cosi | Material, Recording |
-| (03/04) | Training and Testing Models | | | Michele Cosi | Material, Recording |
-| (03/18) | End-to-end ML workflow pt.1 | | | Michele Cosi, Carlos Lizárraga, Leonardo Soto Hernandez | Material, Recording |
-| (03/25) | End-to-end ML workflow pt.2 | | | Michele Cosi, Carlos Lizárraga, Leonardo Soto Hernandez | Material, Recording |
+|(01/28) | The moving parts of Functional Open Science | Reproducibility, git, hugging face, containers, workflows | Michele Cosi / Carlos Lizárraga | Material, Recording |
+|(02/04) | AI's Role and Tools in Open Science  | | Michele Cosi / Carlos Lizárraga | Material, Recording |
+| (02/11) | Working in the Cloud: JetStream2 | | Michele Cosi | Material, Recording |
+| (02/18) | Handling Images & Videos pt. 1 | | Michele Cosi | Material, Recording |
+| (02/25) | Handling Images & Videos pt. 2 | | Michele Cosi | Material, Recording |
+| (03/04) | Training and Testing Models | | Michele Cosi | Material, Recording |
+| (03/18) | End-to-end ML workflow pt.1 | | Michele Cosi, Carlos Lizárraga, Leonardo Soto Hernandez | Material, Recording |
+| (03/25) | End-to-end ML workflow pt.2 | | Michele Cosi, Carlos Lizárraga, Leonardo Soto Hernandez | Material, Recording |
 
 ***
 
