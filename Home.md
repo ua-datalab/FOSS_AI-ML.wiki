@@ -29,14 +29,14 @@ All sessions are recorded and uploaded to the [University of Arizona's DataLab Y
 
 | Date | Title | Topic | Description | Instructors | Material Link/Recording |
 | :--: | :-- | :-- | :-- | :-- | :--|
-|(01/28) | The moving parts of Functional Open Science | | Reproducibility, git, hugging face, containers, workflows | Michele Cosi / Carlos Lizárraga | [Material](), [Recording]() |
-|(02/04) | AI's Role and Tools in Open Science  | | | Michele Cosi / Carlos Lizárraga | [Material](), [Recording]() |
-| (02/11) | Working in the Cloud: JetStream2 | | | Michele Cosi | [Material](), [Recording]() |
-| (02/18) | Software Environments/Reproducibility | | | Michele Cosi | [Material](), [Recording]() |
-| (02/25) | Data Mining? | | | Francesca Vitali? | [Material](), [Recording]() |
-| (03/04) | Workflows | | Nextflow/Snakemake  | Michele Cosi | [Material](), [Recording]() |
-| (03/18) | End-to-end ML workflow pt.1 | | | Michele Cosi, Carlos Lizárraga | [Material](), [Recording]() |
-| (03/25) | End-to-end ML workflow pt.2 | | | Michele Cosi, Carlos Lizárraga | [Material](), [Recording]() |
+|(01/28) | The moving parts of Functional Open Science | | Reproducibility, git, hugging face, containers, workflows | Michele Cosi / Carlos Lizárraga | Material, Recording |
+|(02/04) | AI's Role and Tools in Open Science  | | | Michele Cosi / Carlos Lizárraga | Material, Recording |
+| (02/11) | Working in the Cloud: JetStream2 | | | Michele Cosi | Material, Recording |
+| (02/18) | Handling Images & Videos pt. 1 | | | Michele Cosi | Material, Recording |
+| (02/25) | Handling Images & Videos pt. 2 | | | Michele Cosi | Material, Recording |
+| (03/04) | Training and Testing Models | | | Michele Cosi | Material, Recording |
+| (03/18) | End-to-end ML workflow pt.1 | | | Michele Cosi, Carlos Lizárraga, Leonardo Soto Hernandez | Material, Recording |
+| (03/25) | End-to-end ML workflow pt.2 | | | Michele Cosi, Carlos Lizárraga, Leonardo Soto Hernandez | Material, Recording |
 
 ***
 
@@ -50,7 +50,7 @@ All sessions are recorded and uploaded to the [University of Arizona's DataLab Y
  
 ***
 
-Updated: 08/01/2025 (M. Cosi)
+Updated: 09/01/2025 (M. Cosi)
 
 [UArizona Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
 
