@@ -33,10 +33,10 @@ All sessions are recorded and uploaded to the [University of Arizona's DataLab Y
 |(02/04) | AI's Role and Tools in Open Science  | | | Michele Cosi / Carlos Lizárraga | [Material](), [Recording]() |
 | (02/11) | Working in the Cloud: JetStream2 | | | Michele Cosi | [Material](), [Recording]() |
 | (02/18) | Software Environments/Reproducibility | | | Michele Cosi | [Material](), [Recording]() |
-| (02/25) | Data Mining? |  | Francesca Vitali? | [Material](), [Recording]() |
+| (02/25) | Data Mining? | | | Francesca Vitali? | [Material](), [Recording]() |
 | (03/04) | Workflows | | Nextflow/Snakemake  | Michele Cosi | [Material](), [Recording]() |
-| (03/18) | End-to-end ML workflow pt.1 | | Michele Cosi, Carlos Lizárraga | [Material](), [Recording]() |
-| (03/25) | End-to-end ML workflow pt.2 | | Michele Cosi, Carlos Lizárraga | [Material](), [Recording]() |
+| (03/18) | End-to-end ML workflow pt.1 | | | Michele Cosi, Carlos Lizárraga | [Material](), [Recording]() |
+| (03/25) | End-to-end ML workflow pt.2 | | | Michele Cosi, Carlos Lizárraga | [Material](), [Recording]() |
 
 ***
 
