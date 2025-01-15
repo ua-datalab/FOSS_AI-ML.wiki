@@ -23,7 +23,11 @@ Enthusiasm for learning new computational skills | A strong interest in learning
 
 ### Workshop Program 
 
-Time: Tuesdays @2PM (for Zoom link/in person information, please sign up at the [U of A Data Science Institute DataLab website](https://datascience.arizona.edu/education/uarizona-data-lab))
+**Time:** Tuesdays @2PM 
+
+**REGISTRATION:** [Link](https://uarizona.co1.qualtrics.com/jfe/form/SV_cI55gABtcr9GjfE)
+
+(for Zoom link/in person information, please sign up at the [U of A Data Science Institute DataLab website](https://datascience.arizona.edu/education/uarizona-data-lab))
 
 All sessions are recorded and uploaded to the [University of Arizona's DataLab YouTube channel](https://www.youtube.com/watch?v=yrrVcYYcyJQ&list=PLohiBOvMMwCv5MJHC4kcb5QyYU_iZrbG3), where you can also find the other DataLab series: [Natural Language Processing (NLP)](https://www.youtube.com/watch?v=u8jtce4JE40&list=PLohiBOvMMwCt0ZobLYsFx3V2oSh08f_W-&pp=iAQB), [Generative AI](https://www.youtube.com/watch?v=IJn9r6pJykw&list=PLohiBOvMMwCtJ7HffroNxWuVK9fg4iquN&pp=iAQB), [NextGen Geospatial](https://www.youtube.com/watch?v=iUSHoGPbKqo&list=PLohiBOvMMwCt1UL1xFPOsvTzsdoRnTzIB&pp=iAQB).
 
