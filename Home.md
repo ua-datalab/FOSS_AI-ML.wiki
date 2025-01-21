@@ -1,9 +1,9 @@
-## Learning the Fundamental Skills and Tools for Open Science and AI
+## Functional Open Science Skills for AI/ML Applications
 
 <img src="https://raw.githubusercontent.com/ua-datalab/FOSS_AI-ML/refs/heads/main/250121_lambs.png" width=1200>
 
 ***
-## Spring 2025 Workshop: Fundamental Skills for Open Science
+## Spring 2025 Workshop: Functional Open Science Skills for AI/ML Applications
 
 This workshop provides graduate students in public universities with developing skills and learning tools required in today's AI/ML-focused science.
 
@@ -56,7 +56,7 @@ All sessions are recorded and uploaded to the [University of Arizona's DataLab Y
  
 ***
 
-Updated: 14/01/2025 (M. Cosi)
+Updated: 21/01/2025 (M. Cosi)
 
 [UArizona Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
 
