@@ -1,5 +1,7 @@
 ## Learning the Fundamental Skills and Tools for Open Science and AI
 
+<img src="https://raw.githubusercontent.com/ua-datalab/FOSS_AI-ML/refs/heads/main/250121_lambs.png" width=1200>
+
 ***
 ## Spring 2025 Workshop: Fundamental Skills for Open Science
 
