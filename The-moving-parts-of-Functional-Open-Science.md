@@ -198,7 +198,6 @@ Thi section is going to cover 3 methods to help you achieve/improve Reproducibil
 
 - [Software Environments & Conda](#software-environments--conda)
 - [Containers](#containers)
-- [Workflows](#workflows)
 
 ### Software Environments & Conda
 
