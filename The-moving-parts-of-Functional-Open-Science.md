@@ -54,7 +54,6 @@ In this session we will cover the following:
 - Reproducibility
     - Software Environments & Conda
     - Containers
-    - Workflows
 
 >[!note]
 > :question: **Noticing Anything?**
