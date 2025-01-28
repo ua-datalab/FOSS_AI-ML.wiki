@@ -56,7 +56,7 @@ All sessions are recorded and uploaded to the [University of Arizona's DataLab Y
  
 ***
 
-Updated: 21/01/2025 (M. Cosi)
+Updated: 28/01/2025 (M. Cosi)
 
 [UArizona Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
 
