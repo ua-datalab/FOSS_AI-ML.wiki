@@ -1,5 +1,3 @@
-# The role of AI in Open Science
-
 <br>
 <br>
 <p align="center">
