@@ -12,8 +12,8 @@
 >[!important]
 > :clock1: **Schedule**
 > - 2:00pm-2:10pm: Welcome and Introduction to the topic
-> - 2:10pm-2:20pm: Convolutional Neural Network Architecture (+ *what's a Convolution?*)
-> - 2:20pm-3:00pm: 
+> - 2:10pm-2:30pm: Overview on Convolutional Neural Network Architecture
+> - 2:30pm-end: small example through Jupyter Notebook running on JS2
 
 >[!important]
 > :heavy_exclamation_mark: **Requirements**
