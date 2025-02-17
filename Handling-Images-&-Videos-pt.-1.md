@@ -1,6 +1,3 @@
-# Handling Images & Videos pt. 1
-
-
 📓 Notebook link: [CNN.ipynb](https://github.com/ua-datalab/FOSS_AI-ML/blob/main/CNN.ipynb) ([raw](https://github.com/ua-datalab/FOSS_AI-ML/blob/main/CNN.ipynb?raw=true))
 
 <br>
