@@ -137,7 +137,7 @@ conda install -c conda-forge ultralytics
 ```
 
 >[!important]
-> :heavy_exclamation_mark: **Important!**
+> :heavy_exclamation_mark: **Note:**
 > For YOLO and Ultralytics to work as intended, one should have **[PyTorch](https://pytorch.org/)** installed.
 
 ### [Gradio](https://www.gradio.app/) 
