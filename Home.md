@@ -41,8 +41,8 @@ All sessions are recorded and uploaded to the [University of Arizona's DataLab Y
 | (02/18) | Handling Images & Videos pt. 1 | Discover techniques for processing and analyzing image and video data. This session introduces foundational tools and libraries, such as OpenCV and Gradio, for handling visual data in machine learning workflows. Participants will learn how to preprocess images, handle different file formats, and extract meaningful features for analysis.  | Michele Cosi | [Material](https://github.com/ua-datalab/FOSS_AI-ML/wiki/Handling-Images-&-Videos-pt.-1), [Recording](https://www.youtube.com/watch?v=lnkKm81IozU) |
 | (02/25) | Handling Images & Videos pt. 2 | Continuing from the previous workshop, this session aims to solidify concepts and techniques applicable to handling images and videos in order to train and test AI/ML models. | Michele Cosi | [Material](https://github.com/ua-datalab/FOSS_AI-ML/wiki/Handling-Images-&-Videos-pt.-2), Recording |
 | (03/04) | Training and Testing Models | This session covers critical concepts like data splitting (training, validation, and test sets), evaluating model performance, and hyperparameter tuning. Participants will explore common pitfalls and best practices for achieving reliable results, using concepts and code developed in previous sessions. | Michele Cosi, Mithün Paul | Material, Recording |
-| (03/18) | End-to-end ML Workflow pt.1 | The core of the workshop: attendees will apply the tools and techniques acquired thus far. In this and the following session, attendees will learn how to build an complete AI/ML pipeline, from data preparation, labeling, training, testing and real world applications. This session will be focused on the first part of the pipeline: data preparation and labelling. | Michele Cosi, Carlos Lizárraga, Leonardo Soto Hernandez, Mithün Paul | Material, Recording |
-| (03/25) | End-to-end ML Workflow pt.2 | Continuing from the previous session, this workshop aims to use the previously labelled data in order to train, test and run a model. | Michele Cosi, Carlos Lizárraga, Leonardo Soto Hernandez, Mithün Paul | Material, Recording |
+| (03/18) | End-to-end ML Workflow pt.1 | The core of the workshop: attendees will apply the tools and techniques acquired thus far. In this and the following session, attendees will learn how to build an complete AI/ML pipeline, from data preparation, labeling, training, testing and real world applications. This session will be focused on the first part of the pipeline: data preparation and labelling. | Michele Cosi, Carlos Lizárraga, Leonardo Soto Hernandez, Mithün Paul | [Material](https://github.com/ua-datalab/FOSS_AI-ML/wiki/Bringing-It-All-Together), Recording |
+| (03/25) | End-to-end ML Workflow pt.2 | Continuing from the previous session, this workshop aims to use the previously labelled data in order to train, test and run a model. | Michele Cosi, Carlos Lizárraga, Leonardo Soto Hernandez, Mithün Paul | [Material](https://github.com/ua-datalab/FOSS_AI-ML/wiki/Bringing-It-All-Together), Recording |
 
 ***
 
@@ -56,7 +56,7 @@ All sessions are recorded and uploaded to the [University of Arizona's DataLab Y
  
 ***
 
-Updated: 02/25/2025 (M. Cosi)
+Updated: 03/18/2025 (M. Cosi)
 
 [UArizona Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
 
